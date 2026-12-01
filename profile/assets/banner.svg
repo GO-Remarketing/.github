@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">GO Remarketing Solutions</title>
+  <desc id="desc">Helping automotive professionals move forward. Navy, blue and orange branding from go-remarketing.com.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="380" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#111857"/>
+    <path d="M920 0H1200V380H1040Z" fill="#172264"/>
+    <g fill="none" stroke-width="24">
+      <circle cx="1104" cy="210" r="138" stroke="#233679"/>
+      <path d="M1104 72a138 138 0 0 1 138 138" stroke="#56a3de"/>
+      <path d="M1242 210a138 138 0 0 1-138 138" stroke="#014b84"/>
+    </g>
+    <path d="M1027 212h106m-29-29 29 29-29 29" fill="none" stroke="#ff5e00" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="48" y="36" width="125" height="92" rx="10" fill="#fff"/>
+    <image x="48" y="36" width="125" height="92" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAH0AAABcCAMAAAB0rkqEAAAAA3NCSVQICAjb4U/gAAAB11BMVEUAAEOGiqozM2b///9dYo3U1uERGFiytMg9QXUHDVCAg6UZIFzn5+6bnrh0eJxMUIHAwtIMFFTx8fUBCEwjKWQ2PHHe3+dpbZSlp7/FyNeSk7EUG1lXXIkAB0pCSHm2uMsqMGns7PINEFEQF1ZmZpl6fqEEDE4gJWEAA0eLjq7a2+Vucpnh4uqqrMPNztueobqWmrJSWIX39/lITX7CxdVkaZIQFVUxN24UGFkMFFE5PHJ9gaMICk0IEFHp6vCytcnj5es1OW3X1+MECUwnLWa7vc9aX4oAAUchKGJscJdQVYM/RHfv7/MECEnP0d45QXFhZo/Ky9oYHFqtr8WenraipLxxdZscI155fJ/BwtOXmrbb3Oaoq8GSlbFbXooUF1bq6/AkLGWKiqqOka8zM2bz8/e5u85RVYYjJmGChqfX199FSntXWojr7/OytsbX2+NBRXV8f6K1tsqmqcDn5+u9vtCZm7ZUWYZpbZXLzdvb3+dOVIJcYYvS098ABEmGhqb3+PoQEFEUFFUAAEXj4+t1eZ5ZXorFxtYoLWlJUX0cIFwzM2abnrleZI86QHVhZZKVl7NxdZ7O0tuursKiorqdn7qjpr5BRnnKyteusca2us6Ojq7////DDUXqAAAAnXRSTlP///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8Ay/y8TAAAAAlwSFlzAAAK6wAACusBgosNWgAAABx0RVh0U29mdHdhcmUAQWRvYmUgRmlyZXdvcmtzIENTNui8sowAAAV/SURBVGiB7ZnbT9tIFIcTGQwuFDBDoEswBCKGaWGLuIQopA5sHDCECNEiCFDYBaGgRuWFreiyAkZZGYqEAPWFUqT9Y9e5jO3EF+KQLHvJ7yXgOXO+meOZMxc7/nxKOar0Kr1Kr9Kr9P8XfWjeVTHNtz9AX7yhK6ib15b07YVKwmV8oxV9uLJwmt6wogcrTQ9a0ZOVpier9H8hnZXltSifyKj8dBZiDCDsg5DjuICRBSMXwLTkX76sdEbk/TXOzan1i57lXd8kK8KCCPAYz0XXrupkLXfOL9AImETAPh1gT/BtjFKUOHVOYpzXuEvfXqNqkHp/+5FBXqN3ZJceED2fE1ShXviREl7sPhjSGcwcc/DxdI4/iOlcpwMQZEC24/jkvZEB9eMc0vfeHh1FWgxdyzr8ILjdboEdNjOYHpF0b98WXayfNvNNUSEXpPHcuLkB1SSyj6CLY60WvkMenpsLWxhQ1Hkh3gYdTVrBU90cjFvD03hviXQ40K7xM3qxNfgl6kv2bOceJCWe14Y9Nb41OBv19W++0uL3xRLp4FfVSczplzMKBhgLbf2h9JMwzaOvqkGi08WkDQBC77rWNRU9wF0KXfSpPnoiEghkY8hC6cOy/GgJgWPV4NAvEgO5VbBDnaUzAlsCnW9Qh7tTELQdEIQkFWYZdlEx2HjzJi/ADpf60q5RCXSUVOoHHQF3nvOAw7nKcWpsvmKGzhfyKG0PezWdL5LO00r2vMWFs1Yu9rJq16cMDKTuFCmuwWrbi6TjL0rbJ3i3zrkc/igxaBwABuWOZ8qbB+qsK5IOXpDKXcjAt9y8l4lQRrFByah1LEtmXiwCbdIDbrJ0vOVN9gpzkbasWH3c05JWSfuX1OW4ODq4UYacZAzP7rMyMi6Gnl4yIzgl9MXR8Syh32lfKgtVMVmZbuNYSJbHQ15pYHF07jxXczuu3cUN+HVqMN1m4qucj1N1p1kkfZfU1AaWW6NGC/UbZ0ZHBzkfZ3Fl6NikX2jpOEjptG9O78iZhHbKQz/Q07sqSV98iH5slGryIz89YJdOYhyKP0C/g2Z0/DxnUmt31OFr4n1B0zcj+o0ZnYVkmW+xO+NAN/F+oMk2BqMu1mZ4rqLT2YYs8rd2sw0fJyvk75pMC5oS2zmRFSxsFndaIimDOrKbaWmhjtTVrjINkZ2MLv3k4HTPeI1TLe8lq0yrX7BLx/OEHp5glDWM5bNy/ExKk4g/d2FaL8lJTMYFNRsXSWfiyrFwBReucry3lhQ2Y/h6XNAvg46Pyu7iyP7ugka7ysjaFfP3F7x0S4ra3aAtRn3GsAAuupTGDzVo2lYsndlR96UbjDal8EgJKpXEOL29+/ZHfsZz1KsH6kHtEl30jlpaU+fV+E8I5MYWL3pXlOe9AxAeZmbGpKRcaTAIrqqHoAumlB01HQh8V/GjnX6IEJBPE7/U1KqPzxEay/6V2nIxKG2BUMOJ5ogz6uJKOk3QgiekeqESM89mo9GODQ2bamEY3EP+Sa3vdoyMXPd/yjvOd5R6kqLF5hRlpVAEAJ+lBeUs+RQp40+sPCfuEMufWsJfcqWfoOWRt6+/siFqPZaDytdbnaHXUOEiYO/mRLox8/7qJjOT8LtlM/b0iKTLwTZvjVDDc0PX3y5z6RVC35mhxebjb43Sd1JjezrPP4yo92Esijv1tztTzbr8Vwpd7j4zdtWuGf1n91E27y6QEQeODjWzMxHurBdwWW4L0wLI3d20cb/3/bBueC0a5wpHspx8QWQkuDIl65NzyTWBYNluSjPu5SwHYV8fBAAwhr3KXiPLkn/Le0tMZH5oy6pSN+TlUpX+j6Q/7dfAp/0S2ntXWbj1V+Cn/QL+xF///15V6VV6lV6lV+n/bfpfBx2fIVxrXcEAAAAASUVORK5CYII="/>
+    <g font-family="Work Sans, Arial, sans-serif">
+      <text x="198" y="79" fill="#fff" font-size="32" font-weight="700">GO Remarketing</text>
+      <text x="200" y="109" fill="#8fc5ec" font-size="14" font-weight="400" letter-spacing="3.5">SOLUTIONS</text>
+      <text x="54" y="216" fill="#fff" font-size="58" font-weight="700">Helping automotive</text>
+      <text x="54" y="284" fill="#8fc5ec" font-size="58" font-weight="700">professionals move forward.</text>
+      <text x="56" y="337" fill="#fff" font-size="17" font-weight="400" letter-spacing="1">SOFTWARE · INSIGHT · WORKFLOW</text>
+    </g>
+    <rect x="56" y="371" width="160" height="9" fill="#ff5e00"/>
+    <rect x="216" y="371" width="160" height="9" fill="#014b84"/>
+    <rect x="376" y="371" width="160" height="9" fill="#56a3de"/>
+    <rect x="536" y="371" width="160" height="9" fill="#7eb4dd"/>
+  </g>
+</svg>
