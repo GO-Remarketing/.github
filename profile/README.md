@@ -32,8 +32,6 @@ From independent dealerships to dealer groups, **GO Remarketing Solutions** help
 
 Want to see how our solutions fit your business? **[Book a demo](https://go-remarketing.com/demo-aanvragen/)** or **[get in touch](https://go-remarketing.com/contact/)**.
 
-For product support, email **[helpdesk@go-remarketing.com](mailto:helpdesk@go-remarketing.com)**.
-
 ---
 
 <p align="center">
